@@ -3,8 +3,6 @@ import javax.swing.JFrame;
 import javax.swing.JButton;
 import javax.swing.JLabel;
 import javax.swing.JPanel;
-import java.awt.Font;
-import java.awt.BorderLayout;
 import java.util.Random;
 
 
@@ -21,7 +19,7 @@ public class RollingDiceUI {
 	frame.add(panel);
 	frame.setSize(300,300);
 	frame.setVisible(true);
-	click.addActionListener(e->{Random dice=new Random();
+	click.addActionListener(_->{Random dice=new Random();
 			int x= dice.nextInt(6)+1;
 			number.setText("your number is " + String.valueOf(x) );
 			;
